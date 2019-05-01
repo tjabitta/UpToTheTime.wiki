@@ -40,3 +40,13 @@ Google Plus Feeds and Post v6
 * https://www.npmjs.com/package/angular-bootstrap-datetimepicker
 * https://www.npmjs.com/package/aurelia-bootstrap-datetimepicker
 * https://www.npmjs.com/package/datepicker-bootstrap
+
+
+
+* https://www.google.com/search?q=angular+2+datepicker&rlz=1C1DIMC_enGB840GB840&oq=angular+2+dat&aqs=chrome.2.69i57j0l5.9098j0j7&sourceid=chrome&ie=UTF-8
+
+
+* https://www.npmjs.com/package/ng2-datepicker
+* https://www.npmjs.com/package/angular2-datetimepicker
+* https://github.com/CuppaLabs/angular2-datetimepicker
+* https://cuppalabs.github.io/angular2-datetimepicker/#/datepicker
