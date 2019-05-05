@@ -18,4 +18,5 @@
 * https://github.com/sitepoint-editors/contact-book-offline
 * https://github.com/abbassoftware?tab=repositories
 * https://github.com/sitepoint-editors/Android-VideoTube
-* 
+* https://github.com/k33ptoo
+* https://github.com/k33ptoo?tab=repositories
