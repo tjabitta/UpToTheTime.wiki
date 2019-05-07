@@ -1,0 +1,10 @@
+* https://www.instagram.com/asiricomedy/
+* https://www.instagram.com/alutaemir/
+* https://www.instagram.com/thecuteabiola/
+* https://www.instagram.com/bigbirdkuti/
+* https://www.instagram.com/itshelenpaul/
+* https://www.instagram.com/nkechiblessingsunday/
+* https://www.instagram.com/nkechis_secret/
+* https://www.instagram.com/pingexpress/
+* https://www.instagram.com/middlechase/
+* https://middlechase.com/
