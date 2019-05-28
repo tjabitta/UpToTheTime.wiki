@@ -8,3 +8,17 @@
 * https://www.instagram.com/pingexpress/
 * https://www.instagram.com/middlechase/
 * https://middlechase.com/
+* https://www.instagram.com/dontjealousme/
+* https://www.instagram.com/jummyjuice/
+* https://www.instagram.com/officialarole/
+* https://www.instagram.com/insidediaspora/
+* https://www.instagram.com/aare_ona_kakanfo_of_yorubaland/
+* https://www.instagram.com/qdot_alagbe/
+* https://www.instagram.com/babatee.1/
+* https://www.instagram.com/officialyemielesho/
+* https://www.instagram.com/iamlizzyjay/
+* https://www.instagram.com/zlatan_ibile/
+* https://www.instagram.com/nairamarley/
+* https://www.instagram.com/thecuteabiola/
+* https://www.instagram.com/awogoogle/
+* https://www.instagram.com/bypnetwork/
