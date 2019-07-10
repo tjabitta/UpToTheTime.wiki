@@ -13,3 +13,4 @@ Welcome to the UpToTheTime wiki!
 * https://dojotoolkit.org/
 * https://ionicframework.com/
 * https://www.nativescript.org/
+* https://www.typescriptlang.org/
