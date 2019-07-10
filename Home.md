@@ -4,3 +4,10 @@ Welcome to the UpToTheTime wiki!
 * https://public-apis.xyz/
 * http://brackets.io/
 
+***
+
+* https://aurelia.io/
+* https://vuejs.org/
+* https://angular.io/
+* https://reactjs.org/
+* https://dojotoolkit.org/
