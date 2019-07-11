@@ -19,3 +19,8 @@ Welcome to the UpToTheTime wiki!
 
 * https://www.outsystems.com/
 * https://www.mendix.com/
+
+***
+
+* https://trin-devadmin/tcs-uat
+* https://trin-devadmin/tcs-ci
