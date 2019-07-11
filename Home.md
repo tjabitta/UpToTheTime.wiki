@@ -2,6 +2,7 @@ Welcome to the UpToTheTime wiki!
 
 * https://www.lagosboats.com/
 * https://public-apis.xyz/
+* https://every-layout.dev/
 * http://brackets.io/
 
 ***
