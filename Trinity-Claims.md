@@ -23,3 +23,24 @@
 
 * https://www.google.com/search?q=servicelocator+pattern&rlz=1C1GCEU_enGB854GB854&oq=servicelocator+pattern&aqs=chrome..69i57j0l5.3284j0j7&sourceid=chrome&ie=UTF-8
 
+
+
+
+\\trin-devadmin
+\\trin-devadmin\tcs
+\\trin-devadmin\c$
+\\trin-devadmin\c$\Projects\Email Pickup
+\\trin-devadmin\wwwroot
+\\trin-devadmin\wwwroot\tcs-ci\webroot
+
+https://trin-devadmin:8443/tfs/defaultcollection/_projects
+https://trin-devadmin/tcs-ci/dashboard/advancedsearch/?Keywords=tpeh
+https://trin-devadmin/tcs-ci/instruction/createsupplierinstructiongroup/?enquiryId=21967&targetPartyId=11446&instructionTypeId=1&instructionCategoryId=3
+https://trin-devadmin/tcs-ci/fnol/damagecapture/22968/
+
+https://trin-devadmin:8443/tfs/defaultcollection/TCS/_wiki/wikis/TCS.wiki?wikiVersion=GBwikiMaster&_a=edit&pagePath=%2FService%20Desk%20Common%20Issues
+
+
+https://trin-devadmin/tcs-ci/instruction/createsupplierinstructiongroup/?enquiryId=22975&targetPartyId=11453&instructionTypeId=1&instructionCategoryId=2
+https://trin-devadmin/tcs-ci/instruction/sendsupplierinstruction/24627/?enquiryId=22975&instructionGroupId=24592
+https://trin-devadmin/tcs-ci/instruction/listinstructions/?enquiryId=22975&area=
