@@ -1,0 +1,15 @@
+* https://github.com/rgoddat/AngularUnity
+* https://github.com/amcdnl/ngx-webgl
+* https://github.com/rgoddat
+* https://github.com/amcdnl
+* https://github.com/swimlane/ngx-ui
+* https://github.com/swimlane/ngx-datatable
+* https://github.com/swimlane/ngx-charts
+* https://www.khronos.org/webgl/
+* https://www.toptal.com/javascript/3d-graphics-a-webgl-tutorial
+* https://www.google.com/search?rlz=1C1GCEU_enGB854GB854&ei=Nt4tXamVBsnVgQbfuo64DA&q=webgl+angular&oq=WebGL+ang&gs_l=psy-ab.1.0.0l4j0i22i30l6.1367.4155..5841...0.0..0.48.187.4......0....1..gws-wiz.......0i71j0i67.66xRfnizo4E
+* https://www.google.com/search?q=WebGL&rlz=1C1GCEU_enGB854GB854&oq=WebGL&aqs=chrome..69i57j69i60l2&sourceid=chrome&ie=UTF-8
+* https://en.wikipedia.org/wiki/WebGL
+* https://en.wikipedia.org/wiki/Unity_(game_engine)
+* https://en.wikipedia.org/wiki/DirectX
+* https://www.google.com/search?rlz=1C1GCEU_enGB854GB854&q=OpenGL&stick=H4sIAAAAAAAAAONgFuLQz9U3MEpOt1QCs0xziy21-Jzzc3Pz84IzU1LLEyuLF7Gy-Rek5rn77GBlBACqMBnKMgAAAA&sa=X&ved=2ahUKEwj7qsys_rjjAhUAShUIHcSXAn4QxA0wHnoECAsQBw
