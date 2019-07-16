@@ -4,6 +4,7 @@ Welcome to the UpToTheTime wiki!
 * https://public-apis.xyz/
 * https://every-layout.dev/
 * http://brackets.io/
+* http://www.priceapi.com/
 
 ***
 
@@ -25,3 +26,4 @@ Welcome to the UpToTheTime wiki!
 
 * https://trin-devadmin/tcs-uat
 * https://trin-devadmin/tcs-ci
+* https://portal.trinityclaims.co.uk/customerportal/
