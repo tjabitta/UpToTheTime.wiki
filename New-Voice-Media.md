@@ -4,4 +4,14 @@
 * https://developer.newvoicemedia.com/guides/getting-started-with-newvoicemedia-apis
 * https://authentication.developer.newvoicemedia.com/guides/how-to-authenticate-with-a-newvoicemedia-api
 * https://conversation-analyzer.developer.newvoicemedia.com/guides/retrieving-information-about-multiple-call-recordings-using-c
-
+* https://interactions.developer.newvoicemedia.com/explorer
+* https://user-admin.developer.newvoicemedia.com/explorer
+* https://authentication.developer.newvoicemedia.com/explorer
+* https://agents-availability.developer.newvoicemedia.com/reference/agent-availability/get-agents-availabilities
+* https://agents-availability.developer.newvoicemedia.com/
+* https://developer.newvoicemedia.com/guides/how-to-use-the-newvoicemedia-developer-portal-with-newvoicemedia-apis
+* https://developer.newvoicemedia.com/guides/getting-started-with-newvoicemedia-apis
+* https://developer.newvoicemedia.com/
+* https://developer.newvoicemedia.com/guides/getting-started-with-newvoicemedia-apis
+* https://conversation-analyzer.developer.newvoicemedia.com/guides/retrieving-information-about-multiple-call-recordings-using-c
+* https://newvoicemedia.atlassian.net/wiki/spaces/DP/pages/1020690952/Winter+19
