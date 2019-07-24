@@ -7,6 +7,12 @@ Welcome to the UpToTheTime wiki!
 * http://www.priceapi.com/
 * https://zorinos.com/
 * https://catlight.io/
+* https://kite.com/
+* https://www.codota.com/
+* https://www.deepcode.ai/
+* https://microsoft.github.io/prose/
+* https://github.com/tonybeltramelli/pix2code
+
 
 ***
 
