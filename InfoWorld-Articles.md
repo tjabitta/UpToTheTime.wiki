@@ -1,6 +1,8 @@
 * https://www.infoworld.com/article/3409093/kubernetes-on-aws-azure-and-google-cloud.html
 * https://www.infoworld.com/article/3409043/a-first-look-at-the-new-azure-sdks.html
 * https://www.infoworld.com/article/2847706/amazon-ecs-turns-docker-containers-into-new-vms.html
+* https://www.infoworld.com/article/3410559/5-machine-learning-tools-to-ease-software-development.html
+* 
 
 
 
