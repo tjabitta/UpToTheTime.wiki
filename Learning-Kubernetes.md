@@ -3,3 +3,11 @@
 * https://blog.alexellis.io/be-kind-to-yourself/
 * https://microk8s.io/
 
+
+***
+
+* https://redmonk.com/sogrady/2018/11/07/vmware-heptio/
+* https://redmonk.com/
+* https://thenewkingmakers.com/
+* https://www.google.com/search?q=MicroK8s&rlz=1C1GCEU_enGB854GB854&oq=MicroK8s&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8
+* https://www.google.com/search?rlz=1C1GCEU_enGB854GB854&ei=bAo7XaWRD832gQaPzZbADA&q=kind+kubernetes&oq=Kind+ku&gs_l=psy-ab.1.0.0l5j0i10l3j0j0i10.8840.10535..12880...0.0..0.122.247.2j1....2..0....1..gws-wiz.......0i71j0i131i67i70i249j0i67j0i131i67j0i273.kfnJcKb7iMk
