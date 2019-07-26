@@ -2,7 +2,9 @@
 * https://www.infoworld.com/article/3409043/a-first-look-at-the-new-azure-sdks.html
 * https://www.infoworld.com/article/2847706/amazon-ecs-turns-docker-containers-into-new-vms.html
 * https://www.infoworld.com/article/3410559/5-machine-learning-tools-to-ease-software-development.html
-* 
+* https://www.infoworld.com/article/3409980/will-complexity-kill-kubernetes.html
+* https://www.infoworld.com/article/3268073/what-is-kubernetes-container-orchestration-explained.html
+* https://www.infoworld.com/article/3329298/kubernetes-is-so-hardbut-worth-the-pain.html
 
 
 
