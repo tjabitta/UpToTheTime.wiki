@@ -5,8 +5,13 @@
 * https://www.infoworld.com/article/3409980/will-complexity-kill-kubernetes.html
 * https://www.infoworld.com/article/3268073/what-is-kubernetes-container-orchestration-explained.html
 * https://www.infoworld.com/article/3329298/kubernetes-is-so-hardbut-worth-the-pain.html
-
-
+* https://www.infoworld.com/article/3322120/sorry-linux-kubernetes-is-now-the-os-that-matters.html
+* https://www.infoworld.com/article/3316551/what-ibm-red-hat-means-to-the-cloud-and-developers.html
+* https://www.infoworld.com/article/2608445/review--openshift-shines-for-developers-and-ops.html?nsdr=true
+* https://www.infoworld.com/article/3285908/how-red-hat-has-come-to-dominate-kubernetes.html?nsdr=true
+* https://www.infoworld.com/article/3329298/kubernetes-is-so-hardbut-worth-the-pain.html
+* https://www.infoworld.com/article/3400864/hadoop-runs-out-of-gas.html
+* https://www.infoworld.com/article/3411936/netbeans-111-adds-java-ee-8-support.html
 
 
 * https://docs.docker.com/docker-for-azure/
