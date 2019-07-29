@@ -3,6 +3,7 @@
 * https://blog.alexellis.io/be-kind-to-yourself/
 * https://microk8s.io/
 * https://github.com/kubernetes/minikube
+* https://www.aquasec.com/wiki/display/containers/70+Best+Kubernetes+Tutorials
 
 
 ***
