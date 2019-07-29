@@ -15,7 +15,10 @@
 * https://kubernetes.io/docs/tutorials/
 * https://www.aquasec.com/wiki/display/containers/70+Best+Kubernetes+Tutorials
 * https://www.digitalocean.com/community/tutorials/an-introduction-to-kubernetes
-
+* https://www.infoworld.com/article/3409093/kubernetes-on-aws-azure-and-google-cloud.html
+* https://www.infoworld.com/article/3319777/12-ways-azure-beats-aws.html
+* https://www.infoworld.com/article/3316436/11-ways-google-cloud-beats-aws.html
+* https://www.infoworld.com/article/3321176/11-ways-aws-beats-azure-and-google-cloud.html
 
 ***
 
