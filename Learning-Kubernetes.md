@@ -5,6 +5,8 @@
 * https://github.com/kubernetes/minikube
 * https://www.aquasec.com/wiki/display/containers/70+Best+Kubernetes+Tutorials
 * https://learnk8s.io/blog/installing-docker-and-kubernetes-on-windows/
+* https://www.hanselman.com/blog/HowToSetUpKubernetesOnWindows10WithDockerForWindowsAndRunASPNETCore.aspx
+* https://medium.com/jsonlovesyaml/12-step-tutorial-to-setup-kubernetes-on-your-windows-10-laptop-b7784b2253ce
 
 
 ***
