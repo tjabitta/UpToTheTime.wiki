@@ -4,6 +4,7 @@
 * https://microk8s.io/
 * https://github.com/kubernetes/minikube
 * https://www.aquasec.com/wiki/display/containers/70+Best+Kubernetes+Tutorials
+* https://learnk8s.io/blog/installing-docker-and-kubernetes-on-windows/
 
 
 ***
