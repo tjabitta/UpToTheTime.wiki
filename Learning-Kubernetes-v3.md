@@ -7,6 +7,10 @@
 * https://github.com/kubernetes-client/javascript
 
 * https://github.com/kubernetes/community/blob/master/contributors/design-proposals/architecture/architecture.md#the-kubernetes-node
+* https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/container-runtime-interface.md
+* https://github.com/kubernetes-incubator/rktlet
+* https://cri-o.io/
+* https://containerd.io/
 
 ***
 
