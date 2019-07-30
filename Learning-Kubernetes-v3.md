@@ -3,3 +3,5 @@
 * https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 * https://kubernetes.io/docs/home/
 * https://kubernetes.io/docs/reference/
+* https://github.com/kubernetes-client/java
+* https://github.com/kubernetes-client/javascript
