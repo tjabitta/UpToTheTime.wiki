@@ -44,3 +44,5 @@ Welcome to the UpToTheTime wiki!
 ***
 
 * https://paystack.com/
+* https://www.contentful.com/
+* http://www.priceapi.com/
