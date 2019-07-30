@@ -6,6 +6,8 @@
 * https://github.com/kubernetes-client/java
 * https://github.com/kubernetes-client/javascript
 
+* https://github.com/kubernetes/community/blob/master/contributors/design-proposals/architecture/architecture.md#the-kubernetes-node
+
 ***
 
 * https://kubeapps.com/
@@ -18,3 +20,4 @@
 
 * https://eu.udacity.com/course/scalable-microservices-with-kubernetes--ud615
 * https://www.edx.org/course/introduction-to-kubernetes#
+* https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/
