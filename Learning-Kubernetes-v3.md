@@ -13,4 +13,8 @@
 * https://github.com/helm/helm
 * https://github.com/helm/charts
 * https://github.com/helm/charts/tree/master/stable
-* 
+
+***
+
+* https://eu.udacity.com/course/scalable-microservices-with-kubernetes--ud615
+* https://www.edx.org/course/introduction-to-kubernetes#
