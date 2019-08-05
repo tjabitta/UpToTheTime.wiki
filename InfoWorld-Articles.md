@@ -1,3 +1,5 @@
+* https://www.infoworld.com/blog/microsoft-coder/
+
 * https://www.infoworld.com/article/3409093/kubernetes-on-aws-azure-and-google-cloud.html
 * https://www.infoworld.com/article/3409043/a-first-look-at-the-new-azure-sdks.html
 * https://www.infoworld.com/article/2847706/amazon-ecs-turns-docker-containers-into-new-vms.html
