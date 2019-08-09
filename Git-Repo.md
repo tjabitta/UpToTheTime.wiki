@@ -29,3 +29,4 @@
 * https://github.com/actions/starter-workflows
 * https://github.com/actions/example-npm
 * https://github.com/actions/node12-template
+* https://github.blog/2019-08-08-github-actions-now-supports-ci-cd/?utm_campaign=1565290179&utm_medium=social&utm_source=linkedin&utm_content=1565290179
