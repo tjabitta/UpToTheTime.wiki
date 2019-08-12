@@ -1,3 +1,4 @@
+* https://www.infoworld.com/article/3410758/open-source-has-never-been-stronger.html
 * https://www.infoworld.com/blog/microsoft-coder/
 
 * https://www.infoworld.com/article/3409093/kubernetes-on-aws-azure-and-google-cloud.html
