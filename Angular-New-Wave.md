@@ -13,3 +13,6 @@
 * https://js.devexpress.com/Overview/Maps/
 * https://js.devexpress.com/Demos/WidgetsGallery/Demo/VectorMap/ImageMarkers/jQuery/Light/
 * https://community.devexpress.com/blogs/aspnet/archive/2019/08/06/asp-net-core-office-components-new-spreadsheet-and-rich-text-editor-controls-available-in-v19-1.aspx
+
+* https://github.com/ngrx/example-app
+* https://github.com/MikeRyanDev/swui
