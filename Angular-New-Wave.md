@@ -16,3 +16,4 @@
 
 * https://github.com/ngrx/example-app
 * https://github.com/MikeRyanDev/swui
+* https://www.javatpoint.com/angular-spring-crud-example
