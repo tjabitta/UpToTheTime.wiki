@@ -18,3 +18,8 @@
 * https://play.google.com/store/apps/details?id=com.moez.QKSMS
 * https://www.google.com/search?q=Reactive+Programming+with+Kotlin&rlz=1C1GCEU_enGB854GB854&oq=Reactive+Programming+with+Kotlin&aqs=chrome..69i57j69i60l2j69i61&sourceid=chrome&ie=UTF-8
 * https://www.google.com/search?q=Victoria+Gonda&rlz=1C1GCEU_enGB854GB854&oq=Victoria+Gonda&aqs=chrome..69i57j69i61l3&sourceid=chrome&ie=UTF-8
+* https://github.com/googlecodelabs/workbox-lab
+* https://developers.google.com/web/tools/workbox/
+* https://codelabs.developers.google.com/codelabs/workbox-lab/index.html?index=..%2F..%2Findex#1
+* https://towardsdatascience.com/programming-languages-of-the-future-792a8af879f9
+* https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013
