@@ -1,3 +1,4 @@
+* https://www.infoworld.com/article/3435096/tiny-clouds-taking-on-aws-microsoft-azure-and-google-cloud.html
 * https://www.infoworld.com/article/3433923/how-to-address-data-and-architecture-standards-in-agile-development.html
 * https://www.infoworld.com/article/3433868/getting-started-with-microsofts-new-chromium-based-webview-control.html
 * https://www.infoworld.com/article/3434618/semi-supervised-learning-explained.html
