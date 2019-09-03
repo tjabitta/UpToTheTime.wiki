@@ -47,3 +47,7 @@ Welcome to the UpToTheTime wiki!
 * https://paystack.com/
 * https://www.contentful.com/
 * http://www.priceapi.com/
+
+* flux pattern angular
+
+* https://www.google.com/search?rlz=1C1GCEU_enGB854GB854&ei=XlluXafcMJKdgQbIg7X4Dg&q=flux+pattern+angular&oq=Flux+patt&gs_l=psy-ab.1.2.0l10.21947.23294..26314...0.2..0.88.287.5......0....1..gws-wiz.......0i71j0i67i70i249j0i67j0i131i67j0i131.1uYTQUJN9HA
