@@ -7,4 +7,8 @@
 * https://github.com/frankodoom
 * https://github.com/ChrisDusyk
 * https://github.com/ajsaulsberry/BlipAjax
+* https://github.com/EnesAys/NetCoreExample
+* https://github.com/EnesAys/DesignPatterns
+* https://github.com/EnesAys/MVCPortal
+
 
