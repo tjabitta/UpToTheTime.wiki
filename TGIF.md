@@ -50,3 +50,5 @@
 * https://www.terraform.io/intro/index.html
 * https://www.terraform.io/
 * https://www.google.com/search?q=terraform&rlz=1C1GCEU_enGB854GB854&oq=terraf&aqs=chrome.1.69i57j0l5.3935j0j7&sourceid=chrome&ie=UTF-8
+
+* https://firebase.google.com/docs/web/setup
