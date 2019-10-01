@@ -1,3 +1,4 @@
+* https://stefanprodan.com/2016/elasticsearch-cluster-with-docker/
 * https://github.com/stefanprodan
 * https://github.com/stefanprodan/aspnetcore-dockerswarm
 * https://github.com/stefanprodan/mongo-swarm
