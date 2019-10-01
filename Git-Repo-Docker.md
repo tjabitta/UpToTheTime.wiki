@@ -1,3 +1,16 @@
+* https://github.com/stefanprodan
+* https://github.com/stefanprodan/aspnetcore-dockerswarm
+* https://github.com/stefanprodan/mongo-swarm
+* https://github.com/stefanprodan/nexus
+* https://github.com/stefanprodan/prometheus.aspnetcore
+* https://github.com/dzharii/awesome-elasticsearch
+* https://github.com/searchkit/searchkit-starter-app
+* https://github.com/searchkit
+* https://github.com/DaddyMoe?tab=repositories
+
+
+
+
 * https://github.com/docker-solr/docker-solr
 * https://www.google.com/search?q=solr+docker+image&rlz=1C1GCEU_enGB854GB854&oq=solr+docker+image&aqs=chrome..69i57j0l5.11645j0j7&sourceid=chrome&ie=UTF-8
 * https://grpc.io/docs/guides/
