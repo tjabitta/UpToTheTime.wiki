@@ -1,2 +1,0 @@
-* https://www.logicsupply.com/uk-en/
-* https://www.logicsupply.com/uk-en/computers/industrial/?cpsrc=uk_gd_newaud&agid=63123506861&kw=&place=www.tutorialspoint.com&gclid=EAIaIQobChMIrOWGxfqB5AIVLB7TCh15AQQmEAEYASAAEgLXf_D_BwE
